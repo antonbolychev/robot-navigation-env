@@ -1,0 +1,25 @@
+[project]
+name = "robot-navigation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "gymnasium>=1.2.1",
+    "mlflow>=3.5.1",
+    "moviepy>=2.2.1",
+    "numpy>=2.3.4",
+    "pygame>=2.6.1",
+    "stable-baselines3>=2.7.0",
+    "tyro>=0.9.35",
+]
+
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["run", "src"]
+
+
